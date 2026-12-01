@@ -4,6 +4,7 @@ const ASSETS = [
   './index.html',
   './manifest.json',
   './assets/pineapple-office.png',
+  './assets/pineapple-office.jpg',
   './assets/icon-192.png',
   './assets/icon-512.png',
   './assets/icon-180.png'
